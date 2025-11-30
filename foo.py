@@ -1,1 +1,4 @@
-print('I am so hungry right now.')
+"""Calls bottle song """
+from bottles import bottle_song
+
+print(bottle_song(99))
